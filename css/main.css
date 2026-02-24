@@ -285,6 +285,7 @@ body::selection {
 }
 
 .team .team-img {
+    margin-top: 10px;
     overflow: hidden;
     position: relative;
 }
@@ -613,6 +614,7 @@ img {
 #contact .containerr {
     width: 100%;
     height: 100vh;
+
 }
 
 
@@ -710,7 +712,7 @@ img {
 }
 
 
-@media screen and (min-width: 500px) and (max-width: 767px) {
+@media screen and (min-width: 400px) and (max-width: 767px) {
     .home .carousel-caption {
         display: flex;
         flex-direction: column;
