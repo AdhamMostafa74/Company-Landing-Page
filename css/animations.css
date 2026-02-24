@@ -1,0 +1,137 @@
+@keyframes type-writer {
+
+    /* Softwares (0%–33%) */
+    0% {
+        content: " |";
+    }
+
+    3% {
+        content: " S|";
+    }
+
+    6% {
+        content: " So|";
+    }
+
+    9% {
+        content: " Sof|";
+    }
+
+    12% {
+        content: " Soft|";
+    }
+
+    15% {
+        content: " Softw|";
+    }
+
+    18% {
+        content: " Softwa|";
+    }
+
+    21% {
+        content: " Softwar|";
+    }
+
+    24% {
+        content: " Software|";
+    }
+
+    27% {
+        content: " Softwares|";
+    }
+
+    30% {
+        content: " Softwares|";
+    }
+
+    33% {
+        content: " |";
+    }
+
+    /* Apps (34%–66%) */
+    36% {
+        content: " A|";
+    }
+
+    39% {
+        content: " Ap|";
+    }
+
+    42% {
+        content: " App|";
+    }
+
+    45% {
+        content: " Apps|";
+    }
+
+    48% {
+        content: " Apps|";
+    }
+
+    51% {
+        content: " App|";
+    }
+
+    54% {
+        content: " Ap|";
+    }
+
+    57% {
+        content: " A|";
+    }
+
+    60% {
+        content: " |";
+    }
+
+    /* Websites (67%–100%) */
+    67% {
+        content: " W|";
+    }
+
+    70% {
+        content: " We|";
+    }
+
+    73% {
+        content: " Web|";
+    }
+
+    76% {
+        content: " Webs|";
+    }
+
+    79% {
+        content: " Websi|";
+    }
+
+    82% {
+        content: " Websit|";
+    }
+
+    85% {
+        content: " Website|";
+    }
+
+    88% {
+        content: " Websites|";
+    }
+
+    91% {
+        content: " Websites|";
+    }
+
+    94% {
+        content: " Websit|";
+    }
+
+    97% {
+        content: " Websi|";
+    }
+
+    100% {
+        content: " |";
+    }
+}
